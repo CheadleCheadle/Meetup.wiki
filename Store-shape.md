@@ -1,5 +1,4 @@
-Welcome to the API-project wiki!
-store = {
+`store = {
   session: {},
   groups: {
     allGroups: {
@@ -45,4 +44,4 @@ store = {
       Attendees: [attendeeData],
     },
   },
-};
+};`
