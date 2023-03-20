@@ -16,7 +16,6 @@
       Venues: [venuesData],
     },
   },
-
   events: {
     allEvents: {
       [eventId]: {
@@ -34,7 +33,6 @@
       Group: {
         groupData,
       },
-
       Venue: {
         venueData,
       },
